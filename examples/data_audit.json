@@ -1,0 +1,19 @@
+{
+  "original_rows": 18,
+  "accepted_rows": 15,
+  "rejected": [
+    {
+      "row": 13,
+      "reason": "placeholder"
+    },
+    {
+      "row": 14,
+      "reason": "placeholder"
+    },
+    {
+      "row": 15,
+      "reason": "placeholder"
+    }
+  ],
+  "heldout_rows": 6
+}

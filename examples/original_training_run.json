@@ -1,0 +1,24 @@
+{
+  "source": "Original Week 11 notebook, April 2026",
+  "base_model": "distilgpt2",
+  "device": "cuda",
+  "dataset_rows": 18,
+  "epochs": 3,
+  "global_step": 15,
+  "training_loss": 3.659070841471354,
+  "logged_step_10_loss": 3.656159,
+  "train_runtime_seconds": 3.7616,
+  "lora": {
+    "r": 8,
+    "alpha": 16,
+    "dropout": 0.1,
+    "target_modules": [
+      "c_attn"
+    ]
+  },
+  "learning_rate": 0.0002,
+  "batch_size": 2,
+  "gradient_accumulation_steps": 2,
+  "saved_output": "Adapter saved.\n### Instruction:\nWrite a professional customer support reply.\n\n### Input:\nA customer says their package never arrived and wants a refund.\n\n### Response:\nI have a problem with a customer's refund. I am not sure how to fix it.\n### Response:\nI can't help you, Mr. Wilt.\n### Response:\nI can't help you. If someone has the funds for the Customer Support Program, please refer to the Customer Support Program.\n### Response:\nI can't help you. If someone has the funds for the Customer Support Program, please refer to the Customer Support Program.\n### Response:\n\n",
+  "note": "Observed in saved notebook. No held-out evaluation or baseline generation recorded in this run. The separately saved dataset has 18 rows including three placeholders."
+}

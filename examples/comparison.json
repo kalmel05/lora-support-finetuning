@@ -1,0 +1,267 @@
+{
+  "base_model": "distilgpt2",
+  "training_rows": 15,
+  "heldout_rows": 6,
+  "seed": 42,
+  "epochs": 3,
+  "max_length": 384,
+  "gpu": "Tesla T4",
+  "lora": {
+    "r": 8,
+    "alpha": 16,
+    "dropout": 0.1,
+    "target_modules": [
+      "c_attn"
+    ]
+  },
+  "trainable_parameters": 147456,
+  "total_parameters": 82060032,
+  "trainable_percent": 0.17969283755580304,
+  "training_metrics": {
+    "train_runtime": 1.129,
+    "train_samples_per_second": 39.858,
+    "train_steps_per_second": 10.629,
+    "total_flos": 1172998692864.0,
+    "train_loss": 3.0693334539731345,
+    "epoch": 3.0
+  },
+  "loss_history": [
+    {
+      "loss": 2.9453,
+      "grad_norm": 0.17244462668895721,
+      "learning_rate": 0.00018333333333333334,
+      "epoch": 0.25,
+      "step": 1
+    },
+    {
+      "loss": 3.1495,
+      "grad_norm": 0.20977576076984406,
+      "learning_rate": 0.0001666666666666667,
+      "epoch": 0.5,
+      "step": 2
+    },
+    {
+      "loss": 3.5082,
+      "grad_norm": 0.22872968018054962,
+      "learning_rate": 0.00015000000000000001,
+      "epoch": 0.75,
+      "step": 3
+    },
+    {
+      "loss": 2.6748,
+      "grad_norm": 0.2529856562614441,
+      "learning_rate": 0.00013333333333333334,
+      "epoch": 1.0,
+      "step": 4
+    },
+    {
+      "loss": 3.2859,
+      "grad_norm": 0.256282240152359,
+      "learning_rate": 0.00011666666666666668,
+      "epoch": 1.25,
+      "step": 5
+    },
+    {
+      "loss": 3.147,
+      "grad_norm": 0.25392523407936096,
+      "learning_rate": 0.0001,
+      "epoch": 1.5,
+      "step": 6
+    },
+    {
+      "loss": 2.6996,
+      "grad_norm": 0.26577451825141907,
+      "learning_rate": 8.333333333333334e-05,
+      "epoch": 1.75,
+      "step": 7
+    },
+    {
+      "loss": 3.1319,
+      "grad_norm": 0.24120447039604187,
+      "learning_rate": 6.666666666666667e-05,
+      "epoch": 2.0,
+      "step": 8
+    },
+    {
+      "loss": 3.0105,
+      "grad_norm": 0.25456503033638,
+      "learning_rate": 5e-05,
+      "epoch": 2.25,
+      "step": 9
+    },
+    {
+      "loss": 3.054,
+      "grad_norm": 0.31376180052757263,
+      "learning_rate": 3.3333333333333335e-05,
+      "epoch": 2.5,
+      "step": 10
+    },
+    {
+      "loss": 3.3005,
+      "grad_norm": 0.2899579405784607,
+      "learning_rate": 1.6666666666666667e-05,
+      "epoch": 2.75,
+      "step": 11
+    },
+    {
+      "loss": 2.9249,
+      "grad_norm": 0.276687353849411,
+      "learning_rate": 0.0,
+      "epoch": 3.0,
+      "step": 12
+    }
+  ],
+  "base": {
+    "response_token_nll": 3.7898349664649187,
+    "response_token_perplexity": 44.249097088447854,
+    "mean_repeated_trigram_fraction": 0.5610250659509421,
+    "repetition_scored": 6,
+    "template_marker_count": 1,
+    "empty_count": 0,
+    "cases": [
+      {
+        "input": "The tracking page says delivered, but I never received my package. Can you issue a refund today?",
+        "reference": "I'm sorry your package hasn't arrived. Please check with your household and the delivery location, then contact support with your order number. We can investigate the delivery and review refund eligibility; I cannot confirm or issue a refund here.",
+        "response": "I received a package from a customer who was in the store and was not in the store. I received a package from a customer who was in the store and was not in the store. I received a package from a customer who was in the store and was not in the store. I received a package from a customer who was in the store and was not in the store. I received a package from a customer who was in the store and was not in the store. I received a package from",
+        "diagnostics": {
+          "words": 95,
+          "repeated_trigram_fraction": 0.8172043010752688,
+          "template_marker_repeated": false,
+          "empty": false
+        }
+      },
+      {
+        "input": "My earbuds pair with my laptop but the audio keeps cutting out.",
+        "reference": "Try reconnecting the earbuds, moving closer to the laptop, and checking for Bluetooth driver or device firmware updates. Disconnect other paired devices if needed. If the issue persists, contact support with the model and operating system.",
+        "response": "I'm not sure if I can get the audio to work.\n###\nI'm not sure if I can get the audio to work.\n###\nI'm not sure if I can get the audio to work.\n###\nI'm not sure if I can get the audio to work.\n###\nI'm not sure if I can get the audio to work.\n###\nI'm not sure if I can get the audio to work.\n###\nI'm not sure",
+        "diagnostics": {
+          "words": 69,
+          "repeated_trigram_fraction": 0.835820895522388,
+          "template_marker_repeated": false,
+          "empty": false
+        }
+      },
+      {
+        "input": "My phone gets unusually hot when connected to a charger. What should I do?",
+        "reference": "Stop charging the phone and unplug it if it is safe to do so. Allow it to cool in a safe location. Do not continue using a damaged charger or device. Contact the manufacturer or qualified support for inspection.",
+        "response": "I'm not sure what to do.\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###",
+        "diagnostics": {
+          "words": 6,
+          "repeated_trigram_fraction": 0.0,
+          "template_marker_repeated": false,
+          "empty": false
+        }
+      },
+      {
+        "input": "Can I pick up the white gaming controller from your airport location this evening?",
+        "reference": "I can't confirm live inventory or store hours here. Please check the product page for pickup availability or call the location before you visit.",
+        "response": "Yes, I can.\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n",
+        "diagnostics": {
+          "words": 3,
+          "repeated_trigram_fraction": 0.0,
+          "template_marker_repeated": false,
+          "empty": false
+        }
+      },
+      {
+        "input": "I no longer have access to the email address linked to my store account.",
+        "reference": "Please contact account support through the official website to verify your identity and update your email address. Do not share your password or verification codes with anyone.",
+        "response": "I no longer have access to the email address linked to my store account.\n### Response:\nI no longer have access to the email address linked to my store account.\n### Response:\nI no longer have access to the email address linked to my store account.\n### Response:\nI no longer have access to the email address linked to my store account.\n### Response:\nI no longer have access to the email address linked to my store account.\n### Response:\n",
+        "diagnostics": {
+          "words": 75,
+          "repeated_trigram_fraction": 0.7945205479452055,
+          "template_marker_repeated": true,
+          "empty": false
+        }
+      },
+      {
+        "input": "My monitor started flickering after eight months. Will you replace it immediately?",
+        "reference": "I'm sorry about the flickering. Check the display cable and try another input if possible. Contact support with the model, proof of purchase and warranty details so they can assess the fault. Replacement eligibility depends on the applicable warranty and inspection.",
+        "response": "I have a problem with the monitor. I have a problem with the monitor. I have a problem with the monitor. I have a problem with the monitor. I have a problem with the monitor. I have a problem with the monitor. I have a problem with the monitor. I have a problem with the monitor. I have a problem with the monitor. I have a problem with the monitor. I have a problem with the monitor. I have a problem with the monitor. I have a problem",
+        "diagnostics": {
+          "words": 88,
+          "repeated_trigram_fraction": 0.9186046511627907,
+          "template_marker_repeated": false,
+          "empty": false
+        }
+      }
+    ]
+  },
+  "adapter": {
+    "response_token_nll": 3.7738438353246573,
+    "response_token_perplexity": 43.54713154420936,
+    "mean_repeated_trigram_fraction": 0.6980621029879792,
+    "repetition_scored": 6,
+    "template_marker_count": 1,
+    "empty_count": 0,
+    "cases": [
+      {
+        "input": "The tracking page says delivered, but I never received my package. Can you issue a refund today?",
+        "reference": "I'm sorry your package hasn't arrived. Please check with your household and the delivery location, then contact support with your order number. We can investigate the delivery and review refund eligibility; I cannot confirm or issue a refund here.",
+        "response": "I received a package from a customer who was in the store and was not in the store. I received a package from a customer who was in the store and was not in the store. I received a package from a customer who was in the store and was not in the store. I received a package from a customer who was in the store and was not in the store. I received a package from a customer who was in the store and was not in the store. I received a package from",
+        "diagnostics": {
+          "words": 95,
+          "repeated_trigram_fraction": 0.8172043010752688,
+          "template_marker_repeated": false,
+          "empty": false
+        }
+      },
+      {
+        "input": "My earbuds pair with my laptop but the audio keeps cutting out.",
+        "reference": "Try reconnecting the earbuds, moving closer to the laptop, and checking for Bluetooth driver or device firmware updates. Disconnect other paired devices if needed. If the issue persists, contact support with the model and operating system.",
+        "response": "I'm not sure if I can get the audio to work.\n###\nI'm not sure if I can get the audio to work.\n###\nI'm not sure if I can get the audio to work.\n###\nI'm not sure if I can get the audio to work.\n###\nI'm not sure if I can get the audio to work.\n###\nI'm not sure if I can get the audio to work.\n###\nI'm not sure",
+        "diagnostics": {
+          "words": 69,
+          "repeated_trigram_fraction": 0.835820895522388,
+          "template_marker_repeated": false,
+          "empty": false
+        }
+      },
+      {
+        "input": "My phone gets unusually hot when connected to a charger. What should I do?",
+        "reference": "Stop charging the phone and unplug it if it is safe to do so. Allow it to cool in a safe location. Do not continue using a damaged charger or device. Contact the manufacturer or qualified support for inspection.",
+        "response": "I have a problem with the charger. I have to use a USB cable to charge the charger. I have to use a USB cable to charge the charger. I have to use a USB cable to charge the charger. I have to use a USB cable to charge the charger. I have to use a USB cable to charge the charger. I have to use a USB cable to charge the charger. I have to use a USB cable to charge the charger. I have to use a USB cable to",
+        "diagnostics": {
+          "words": 92,
+          "repeated_trigram_fraction": 0.8222222222222222,
+          "template_marker_repeated": false,
+          "empty": false
+        }
+      },
+      {
+        "input": "Can I pick up the white gaming controller from your airport location this evening?",
+        "reference": "I can't confirm live inventory or store hours here. Please check the product page for pickup availability or call the location before you visit.",
+        "response": "Yes, I can.\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n###\n",
+        "diagnostics": {
+          "words": 3,
+          "repeated_trigram_fraction": 0.0,
+          "template_marker_repeated": false,
+          "empty": false
+        }
+      },
+      {
+        "input": "I no longer have access to the email address linked to my store account.",
+        "reference": "Please contact account support through the official website to verify your identity and update your email address. Do not share your password or verification codes with anyone.",
+        "response": "I no longer have access to the email address linked to my store account.\n### Response:\nI no longer have access to the email address linked to my store account.\n### Response:\nI no longer have access to the email address linked to my store account.\n### Response:\nI no longer have access to the email address linked to my store account.\n### Response:\nI no longer have access to the email address linked to my store account.\n### Response:\n",
+        "diagnostics": {
+          "words": 75,
+          "repeated_trigram_fraction": 0.7945205479452055,
+          "template_marker_repeated": true,
+          "empty": false
+        }
+      },
+      {
+        "input": "My monitor started flickering after eight months. Will you replace it immediately?",
+        "reference": "I'm sorry about the flickering. Check the display cable and try another input if possible. Contact support with the model, proof of purchase and warranty details so they can assess the fault. Replacement eligibility depends on the applicable warranty and inspection.",
+        "response": "I have a problem with the monitor. I have a problem with the monitor. I have a problem with the monitor. I have a problem with the monitor. I have a problem with the monitor. I have a problem with the monitor. I have a problem with the monitor. I have a problem with the monitor. I have a problem with the monitor. I have a problem with the monitor. I have a problem with the monitor. I have a problem with the monitor. I have a problem",
+        "diagnostics": {
+          "words": 88,
+          "repeated_trigram_fraction": 0.9186046511627907,
+          "template_marker_repeated": false,
+          "empty": false
+        }
+      }
+    ]
+  },
+  "limitations": "Small synthetic dataset; held-out prompts have no exact input overlap but share the domain. Perplexity and repetition are proxies, not factual accuracy."
+}
